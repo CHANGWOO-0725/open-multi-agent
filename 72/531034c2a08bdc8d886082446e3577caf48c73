@@ -1,0 +1,23 @@
+packages/core/tests/team-duplicate-agents.test.ts
+  s_8651b20b945eed::t_579f84920a011b 1-22
+docs/task-scheduling.md
+  s_8651b20b945eed::t_469fcb5b4f91e3 102-105
+packages/core/src/team/team.ts
+  s_8651b20b945eed::t_aa4e7961781acf 120-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.54-trip",
+  "base_commit_sha": "72531034c2a08bdc8d886082446e3577caf48c73",
+  "prompts": {},
+  "sessions": {
+    "s_8651b20b945eed": {
+      "agent_id": {
+        "tool": "chengxiaobang",
+        "id": "s_1us9ybzrtnwa",
+        "model": "deepseek-flash"
+      },
+      "human_author": "changyumeng <changyumeng@lpt035028.cn1.global.ctrip.com>"
+    }
+  }
+}
